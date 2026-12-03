@@ -98,7 +98,7 @@ theme_mode: # [light | dark]
 cdn:
 
 # sidebar-dakı avatar, lokal və ya CORS resurslarını dəstəkləyir
-avatar: /assets/img/profile.png
+avatar:
 
 # SEO `og:image` meta teqində istifadə olunan saytın ümumi sosial önizləmə şəklinin URL-i.
 # Front matter-də xüsusi `page.image` ilə üstündən yazıla bilər.
