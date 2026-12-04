@@ -1,5 +1,5 @@
 ---
-icon: fas fa-certificate
+icon: fas fa-graduation-cap
 order: 4
 ---
 
