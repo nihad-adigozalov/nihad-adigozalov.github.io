@@ -1,7 +1,7 @@
 ---
 # the default layout is 'page'
 icon: fas fa-info-circle
-order: 4
+order: 1
 ---
 - [My LinkedIn Profile](https://linkedin.com)
 - [My GitHub Profile](https://github.com/nihad-adigozalov)
