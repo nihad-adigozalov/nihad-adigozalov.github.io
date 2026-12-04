@@ -1,7 +1,11 @@
 ---
 ---
 
-@use 'main';
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
 
 #sidebar .sidebar-bottom {
   i.custom-htb,
