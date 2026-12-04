@@ -1,5 +1,5 @@
 ---
-icon: fas fa-graduation-cap
+icon: fas fa-award
 order: 3
 ---
 
