@@ -14,17 +14,16 @@
     width: 1em;
     height: 1em;
     background-color: currentColor;
-    mask-size: contain;
-    mask-repeat: no-repeat;
-    mask-position: center;
+    -webkit-mask: var(--icon) center / contain no-repeat;
+    mask: var(--icon) center / contain no-repeat;
     vertical-align: -0.125em;
   }
 
   i.custom-htb {
-    mask-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTExLjk5NiAwYTEuMTE5IDEuMTE5IDAgMCAwLS41NTguMTVMMi42MDUgNS4yNWExLjExOCAxLjExOCAwIDAgMC0uNTU5Ljk2OHYxMS41NjRjMCAuNC4yMTMuNzY5LjU1OS45NjhsOC44MzMgNS4xYy4zNDUuMi43NzEuMiAxLjExNiAwbDguODMzLTUuMWExLjExOCAxLjExOCAwIDAgMCAuNTU5LS45NjhWNi4yMThjMC0uNC0uMjEzLS43NjktLjU1OS0uOTY4bC04LjgzMy01LjFBMS4xMTkgMS4xMTkgMCAwIDAgMTEuOTk2IDB6bTAgMi41OGw2LjYwNSAzLjgxMy02LjYwNSAzLjgxNC02LjYwNS0zLjgxNEwxMS45OTYgMi41OHpNNC4yOCA4LjMxNmw2LjYwNSAzLjgxNHY3LjYyN0w0LjI4IDE1Ljk0M1Y4LjMxNnptMTUuNDMyIDB2Ny42MjdsLTYuNjA1IDMuODE0VjEyLjEzbDYuNjA1LTMuODE0eiIvPjwvc3ZnPg==");
+    --icon: url("https://cdn.jsdelivr.net/npm/simple-icons@16.39.0/icons/hackthebox.svg");
   }
 
   i.custom-thm {
-    mask-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEwLjY1IDMuNWMtMy4xMSAwLTUuNzEgMi4xOS02LjM1IDUuMTZBMi4yMyA0LjUgMCAwIDAgMCAxMy4xNWMwIDIuNDggMi4wMiA0LjUgNC41IDQuNWgxNC41YzIuMjEgMCA0LTEuNzkgNC00IDAtMi4wOS0xLjYtMy44MS0zLjY1LTMuOThDMTguNjQgNi4xNSAxNS4wMiAzLjUgMTAuNjUgMy41em0tMi4xNSA3LjVoMS4ydjVoLTEuMnYtMy44bC0uOS42di0xLjFsLjk+LS43em0zLjggMGMxLjEgMCAxLjguOSAxLjggMi41cy0uNyAyLjUtMS44IDIuNS0xLjgtLjktMS44LTIuNS43LTIuNSAxLjgtMi41em0wIDEuMWMtLjQgMC0uNy41LS43IDEuNHMuMyAxLjQuNyAxLjQuNy0uNS43LTEuNC0uMy0xLjQtLjctMS40em0zLjMtMS4xaDEuMnY1aC0xLjJ2LTMuOGwtLjkuNnYtMS4xbC45LS43eiIvPjwvc3ZnPg==");
+    --icon: url("https://cdn.jsdelivr.net/npm/simple-icons@16.39.0/icons/tryhackme.svg");
   }
 }
