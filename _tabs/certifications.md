@@ -1,8 +1,6 @@
 ---
-layout: page
-title: Certifications
 icon: fas fa-graduation-cap
-order: 3
+order: 4
 ---
 
 ![HTB CWES](/assets/img/certificates/CWES.jpg){: w="1200" }
