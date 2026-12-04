@@ -27,3 +27,9 @@
     --icon: url("https://cdn.jsdelivr.net/npm/simple-icons@16.39.0/icons/tryhackme.svg");
   }
 }
+
+/* Hide the post license notice and Older/Newer navigation cards. */
+.post-tail-bottom .license-wrapper,
+.post-navigation {
+  display: none !important;
+}
