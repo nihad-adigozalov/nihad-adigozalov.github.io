@@ -4,3 +4,11 @@
 - type: linkedin
   icon: "fab fa-linkedin"
   url: "https://www.linkedin.com/in/nihad-adigozalov/"
+
+- type: hackthebox
+  icon: "custom-htb"
+  url: "https://profile.hackthebox.com/profile/019ea16c-a30c-707e-b0a3-c7491e890527"
+
+- type: tryhackme
+  icon: "custom-thm"
+  url: "https://tryhackme.com/p/Adigozalov"
