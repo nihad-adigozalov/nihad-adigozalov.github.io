@@ -3,7 +3,6 @@
 icon: fas fa-info-circle
 order: 4
 ---
-
 - [My LinkedIn Profile](https://linkedin.com)
 - [My GitHub Profile](https://github.com/nihad-adigozalov)
 - [My HackTheBox Profile](https://profile.hackthebox.com/profile/019ea16c-a30c-707e-b0a3-c7491e890527?utm_medium=copy_url)
