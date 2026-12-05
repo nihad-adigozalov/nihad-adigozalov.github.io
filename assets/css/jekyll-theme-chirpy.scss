@@ -33,3 +33,18 @@
 .post-navigation {
   display: none !important;
 }
+
+/* Hide the cover image on the post page (it stays on the home card). */
+article .post-meta div:has(> .preview-img) {
+  display: none;
+}
+
+/* Hide the author line ("By ..."). */
+article .post-meta > .d-flex > span:first-child {
+  display: none;
+}
+
+/* Hide the read time ("1 min read"). */
+article .post-meta .readtime {
+  display: none;
+}
