@@ -12,7 +12,3 @@
 - type: tryhackme
   icon: "custom-thm"
   url: "https://tryhackme.com/p/Adigozalov"
-
-- type: email
-  icon: "fas fa-envelope"
-  noblank: true 
